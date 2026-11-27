@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support · Simple Cellar</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="../"><img src="../assets/favicon.png" alt=""> Simple Cellar</a>
+      <nav><a href="./">Support</a><a href="../privacy/">Privacy</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap doc">
+    <h1>Support</h1>
+    <p class="updated">Found a bug, or have a question or idea? <a href="https://github.com/markchang/simplecellar/issues/new">Open an issue on GitHub</a>. Please include your iPhone model and iOS version. Don't include your Gemini API key.</p>
+
+    <h2>Getting started</h2>
+    <details open>
+      <summary>What does Simple Cellar need?</summary>
+      <p>An iPhone running iOS 27 or later. Full label reading and the sommelier use Apple Intelligence, available on iPhone 15 Pro and newer with Apple Intelligence turned on (Settings › Apple Intelligence &amp; Siri). On other iPhones, scanning still reads the label text so you can confirm the details, and you can optionally use Google Gemini instead.</p>
+    </details>
+    <details>
+      <summary>How do I scan bottles?</summary>
+      <p>Tap <strong>+</strong> on the Cellar screen and choose <strong>Take photo</strong> or <strong>Choose photo</strong>. You can photograph one label up close or several bottles at once. Make sure the labels face the camera and avoid glare. Check each wine on the review screen, set a rack, row and column, and tap <strong>Add</strong>.</p>
+    </details>
+    <details>
+      <summary>A wine was read wrong. What do I do?</summary>
+      <p>Fix it on the review screen before adding, or open the wine later and tap <strong>Edit</strong>. Wines marked “not sure” are worth a quick check. Closer, sharper photos give the best results.</p>
+    </details>
+
+    <h2>Google Gemini (optional)</h2>
+    <details>
+      <summary>Why would I turn on Gemini?</summary>
+      <p>Gemini is a larger cloud model. It's often better at unusual labels, and it can search the web for current market prices with links to the sources. It's off by default, and you're asked for permission before anything is sent to Google.</p>
+    </details>
+    <details>
+      <summary>How do I set up a Gemini API key?</summary>
+      <ol>
+        <li>Sign in at <a href="https://aistudio.google.com/apikey">Google AI Studio</a> with your Google account.</li>
+        <li>Create an API key and copy it.</li>
+        <li>In Simple Cellar, go to <strong>Settings › Cloud services</strong>, turn on <strong>Use cloud services</strong>, paste the key and tap <strong>Save key</strong>. The app checks the key with Google and tells you whether it works.</li>
+        <li>For price search, turn on billing in Google AI Studio. Label reading and the sommelier also work on Google's free tier.</li>
+      </ol>
+      <p>Google bills your account directly for Gemini use, according to your plan. Simple Cellar shows the tokens you've used in Settings; check Google AI Studio for your actual bill.</p>
+    </details>
+    <details>
+      <summary>Price lookups say “needs billing” or “quota used up”</summary>
+      <p>Google's free tier doesn't include web search. Turn on billing in Google AI Studio (Settings › Billing), or turn off <strong>Look up market prices after scanning</strong> in Simple Cellar's Settings.</p>
+    </details>
+
+    <h2>Your data</h2>
+    <details>
+      <summary>Is my cellar backed up?</summary>
+      <p>Yes, if you're signed in to iCloud. Your cellar and label thumbnails sync to your own private iCloud database and appear on your other devices running Simple Cellar. Only you can access it.</p>
+    </details>
+    <details>
+      <summary>Can I undo a delete?</summary>
+      <p>Yes, for a few seconds. After you delete a wine, tap <strong>Undo</strong> in the bar at the bottom of the screen.</p>
+    </details>
+    <details>
+      <summary>What does the app send anywhere?</summary>
+      <p>With Cloud services off: nothing, apart from iCloud sync to your own account. See the <a href="../privacy/">privacy policy</a> for details.</p>
+    </details>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <a href="../">Home</a><a href="../privacy/">Privacy policy</a>
+      <div style="margin-top:10px">© 2026 Mark Chang</div>
+    </div>
+  </footer>
+</body>
+</html>

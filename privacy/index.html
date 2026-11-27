@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Simple Cellar</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="../"><img src="../assets/favicon.png" alt=""> Simple Cellar</a>
+      <nav><a href="../support/">Support</a><a href="./">Privacy</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap doc">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated November 27, 2026</p>
+
+    <p>Simple Cellar is an app for keeping track of the wine you own. This policy explains what happens to your information when you use it.</p>
+
+    <h2>The short version</h2>
+    <ul>
+      <li>Your cellar stays on your iPhone and in your own private iCloud. The developer doesn't run any servers and doesn't receive your data.</li>
+      <li>There are no accounts, ads, analytics or tracking.</li>
+      <li>If you choose to turn on <strong>Cloud services</strong>, the data needed for that feature is sent to Google's Gemini service using <strong>your own</strong> Gemini API key.</li>
+    </ul>
+
+    <h2>Information stored on your iPhone</h2>
+    <p>The wines you add (names, vintages, locations, prices, notes, label photos), your tasting log and activity history, and your settings are stored on your iPhone, in the app's private storage. They're included in your iPhone's own iCloud or computer backup if you use one. If you delete the app, this data is deleted from the iPhone.</p>
+    <p>If you're signed in to iCloud, your cellar (including label thumbnails) is also synced to <strong>your own private iCloud database</strong> through Apple's CloudKit, so it's backed up and available on your other devices. Only you can access it; the developer can't. You can turn this off in iOS Settings › your name › iCloud.</p>
+    <p>If you save a Gemini API key, it's stored in your iPhone's Keychain.</p>
+
+    <h2>On-device features (the default)</h2>
+    <p>By default, label reading and sommelier suggestions use Apple Intelligence and Apple's text recognition <strong>on your iPhone</strong>. Nothing is sent off the device for these features.</p>
+
+    <h2>Cloud services (optional, off by default)</h2>
+    <p>Cloud services are off until you turn them on and agree to a confirmation that explains what will be sent. When they're on and you've saved a Gemini API key, Simple Cellar sends the following directly from your iPhone to Google:</p>
+    <ul>
+      <li><strong>Label photos</strong> you scan, so Gemini can identify the wines.</li>
+      <li><strong>Wine names and details</strong> when you look up market prices (Gemini searches Google for current listings).</li>
+      <li><strong>Your cellar list and recent tasting notes, along with your question,</strong> when you ask the sommelier.</li>
+    </ul>
+    <p>This data goes straight to Google under your API key. The developer never sees it. Google's handling of it is governed by Google's terms and privacy policy, including the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Note that on Google's free tier, Google says it may use submitted content to improve its products; on paid tiers, Google says it doesn't.</p>
+    <p>You can turn Cloud services off at any time in Settings, or remove your API key.</p>
+
+    <h2>Camera and photos</h2>
+    <p>The camera and photo picker are used only to photograph wine labels you choose to scan. A small crop of each label is saved with the wine.</p>
+
+    <h2>Children</h2>
+    <p>Simple Cellar is intended for adults of legal drinking age and isn't directed at children.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the updated version will be posted on this page with a new date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="https://github.com/markchang/simplecellar/issues">open an issue on GitHub</a>, or see the <a href="../support/">support page</a>.</p>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <a href="../">Home</a><a href="../support/">Support</a>
+      <div style="margin-top:10px">© 2026 Mark Chang</div>
+    </div>
+  </footer>
+</body>
+</html>
